@@ -1,71 +1,46 @@
-# Space Invaders Game with Pygame
+# Space Invaders (Pygame)
 
-This repository contains a space shooter game implemented using Pygame, a popular Python library for creating 2D games.
-
-## Table of Contents
-
-- [Description](#description)
-- [Features](#features)
-- [Installation](#installation)
-- [How to Play](#how-to-play)
-- [Gameplay Screenshots](#gameplay-screenshots)
-- [Contributing](#contributing)
-- [License](#license)
-
-## Description
-
-The Space Shooter game is a 2D arcade-style shooter where the player controls a spaceship to defeat waves of enemy spaceships. The game features:
-- Player-controlled spaceship with movement and shooting capabilities.
-- Various types of enemy spaceships with different behaviors.
-- Health system for both player and enemies.
-- Game levels and increasing difficulty with each level.
-- Game over screen when player loses all lives or health.
+A 2D space shooter written in Python with [Pygame](https://www.pygame.org/). Fly your ship, shoot down waves of enemy ships, and survive as long as you can.
 
 ## Features
 
-- **Player Ship:** Controlled using arrow keys (up, down, left, right) for movement and spacebar to shoot lasers.
-- **Enemies:** Includes multiple types of enemy spaceships (red, green, blue) that shoot lasers and move towards the player.
-- **Health System:** Player starts with a set amount of lives and loses a life when hit by an enemy or enemy laser.
-- **Levels:** Game progresses through levels with increasing enemy count and difficulty.
-- **Game Over:** Displays a "You Lost!" message when the player runs out of lives or health.
+- Player ship with a health bar, movement in four directions and a laser cannon
+- Red, green and blue enemy ships that descend and fire back
+- Each new level adds more enemies
+- Lives and level counters, with a "You Lost!" screen when you run out of lives or health
 
-## Installation
+## Requirements
 
-To run the game locally, follow these steps:
+- Python 3.8+
+- Pygame 2.5+ (installed from `requirements.txt`)
 
-1. Clone the repository:
+## Getting started
 
-   ```bash
-   git clone https://github.com/pharaohmak/space-invaders-game.git
-   cd space-shooter-game
+```bash
+git clone https://github.com/findmakram/python-space-invaders-game.git
+cd python-space-invaders-game
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+python main.py
+```
 
-2. Ensure you have Python and Pygame installed. If not, install Pygame using pip:
+Click the window to start.
 
-    ```bash
-    pip install pygame
-    ```
+## Controls
 
-3. Run the game:
+| Key | Action |
+| --- | --- |
+| `W` `A` `S` `D` | Move |
+| `Space` | Shoot |
 
-    ```bash
-    python space_shooter.py
-    ```
+## Project structure
 
-## How to Play
+```
+main.py           Game loop, ships, lasers, collisions and menus
+assets/           Ship, laser and background sprites
+requirements.txt  Python dependencies
+```
 
-- Use the arrow keys (a, s, d, w) to move your spaceship.
-- Press the spacebar to shoot lasers at enemy spaceships.
-- Avoid enemy lasers and collisions with enemy spaceships.
-- Survive as long as possible by eliminating enemies and avoiding damage.
+## Author
 
-Contributing
-
-Contributions are welcome! Here’s how you can contribute:
-
-- Fork the repository.
-- Make your changes and test them locally.
-- Submit a pull request with a clear description of your changes.
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
+Makram Ibrahim: [findmak.com](https://www.findmak.com) · [GitHub](https://github.com/findmakram) · [LinkedIn](https://www.linkedin.com/in/mak-ibrahim/)
